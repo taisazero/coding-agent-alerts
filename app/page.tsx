@@ -1,6 +1,6 @@
 const facts = [
   ['Recipient', 'One account owner'],
-  ['Purpose', 'Emergency revert-ready alerts'],
+  ['Purpose', 'Production revert-ready alerts'],
   ['Frequency', 'Variable and event-driven'],
   ['Marketing', 'None'],
 ];
@@ -9,9 +9,9 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Coding Agent Emergency Alerts home">
+        <a className="brand" href="#top" aria-label="Coding Agent Alerts home">
           <span className="brand-mark" aria-hidden="true">EA</span>
-          <span>Coding Agent Emergency Alerts</span>
+          <span>Coding Agent Alerts</span>
         </a>
         <nav aria-label="Policy navigation">
           <a href="#consent">Consent</a>
@@ -22,10 +22,10 @@ export default function Home() {
 
       <section className="hero" id="top">
         <p className="eyebrow">Owner-only SMS notifications</p>
-        <h1>Emergency alerts for production rollback decisions.</h1>
+        <h1>Operational alerts for production rollback decisions.</h1>
         <p className="lede">
           This private development tool sends a text only when a coding agent has prepared
-          a production-emergency revert pull request and verified that it is ready for the
+          a production-incident revert pull request and verified that it is ready for the
           account owner&apos;s merge decision.
         </p>
         <div className="fact-grid" aria-label="Campaign summary">
@@ -53,7 +53,7 @@ export default function Home() {
             <p className="section-number">01</p>
             <h2>Campaign purpose</h2>
             <p>
-              Coding Agent Emergency Alerts is a single-recipient operational notification
+              Coding Agent Alerts is a single-recipient operational notification
               service used by its owner. It does not send advertisements, promotions,
               fundraising messages, or messages on behalf of third parties. An alert is sent
               only after an automated release workflow attributes a production incident to a
@@ -63,7 +63,7 @@ export default function Home() {
             </p>
             <div className="notice">
               The service never merges, approves, or deploys code by SMS. It only reports that
-              a verified emergency revert is ready for the owner&apos;s decision.
+              a verified production revert is ready for the owner&apos;s decision.
             </div>
           </section>
 
@@ -95,14 +95,14 @@ export default function Home() {
           <section id="messages">
             <p className="section-number">03</p>
             <h2>Representative messages</h2>
-            <p>Messages identify the service, describe the emergency action, include a GitHub revert pull request link, and provide opt-out instructions.</p>
+            <p>Messages identify the service, describe the operational action, include a GitHub revert pull request link, and provide opt-out instructions.</p>
             <div className="message-card">
               <span>Sample 1</span>
-              <p>From Coding Agent Emergency Alerts: EMERGENCY: Revert ready to merge. [One-sentence incident summary] [GitHub revert PR URL]. Reply STOP to unsubscribe.</p>
+              <p>From Coding Agent Alerts: Revert ready to merge. [One-sentence incident summary] [GitHub revert PR URL]. Reply STOP to unsubscribe.</p>
             </div>
             <div className="message-card">
               <span>Sample 2</span>
-              <p>From Coding Agent Emergency Alerts: A production rollback PR is ready for your merge decision. [Incident impact summary] [GitHub revert PR URL]. Reply STOP to unsubscribe.</p>
+              <p>From Coding Agent Alerts: A production rollback PR is ready for your merge decision. [Incident impact summary] [GitHub revert PR URL]. Reply STOP to unsubscribe.</p>
             </div>
             <p className="fine-print">Messages contain embedded links to GitHub. They do not contain lending, age-gated, marketing, or promotional content.</p>
           </section>
@@ -112,7 +112,7 @@ export default function Home() {
             <h2>Privacy policy</h2>
             <p>
               The destination mobile number and messaging-consent record are used solely to
-              deliver owner-authorized emergency operational alerts. Mobile information will
+              deliver owner-authorized production operational alerts. Mobile information will
               not be sold, rented, or shared with third parties or affiliates for marketing or
               promotional purposes. No message content or mobile information is used for
               advertising.
@@ -126,7 +126,7 @@ export default function Home() {
             </p>
             <p>
               Message frequency varies and is expected to be rare because messages are sent
-              only for qualifying production emergencies. Message and data rates may apply.
+              only for qualifying production incidents. Message and data rates may apply.
               Reply STOP to unsubscribe or HELP for assistance.
             </p>
           </section>
@@ -136,10 +136,10 @@ export default function Home() {
             <h2>Terms of service</h2>
             <p>
               By completing the local opt-in setup, the account owner agrees to receive
-              event-driven operational SMS alerts from Coding Agent Emergency Alerts. Alerts
+              event-driven operational SMS alerts from Coding Agent Alerts. Alerts
               are informational and require the owner to independently review the linked pull
               request before taking action. Delivery is not guaranteed and this service is not
-              a replacement for emergency services, incident-management systems, or human
+              a replacement for incident-management systems or human
               review.
             </p>
             <p>
